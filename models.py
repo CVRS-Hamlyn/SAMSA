@@ -11,6 +11,7 @@ import numpy as np
 
 import torch
 from torch import nn
+import torch.nn.functional as F
 
 # SAM2
 from sam2.sam2_image_predictor import SAM2ImagePredictor

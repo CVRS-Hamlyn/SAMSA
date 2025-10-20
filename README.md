@@ -9,18 +9,11 @@ This repository contains the official implementation for SAMSA and SAMSA2.0.
 
 ## Installation
 
-```
+```bash
 git clone --recursive https://github.com/CVRS-Hamlyn/SAMSA
-
+pip install -e "third_party/sam2/.[notebooks]"
 pip install uv
 uv pip install -r requirements.txt
-```
-
-## Simple Example
-
-```python
-from models import SAM, EqualizedSAM, SAM2, SAMSA, SAMSA2
-
 ```
 
 ## GUI
@@ -28,11 +21,6 @@ from models import SAM, EqualizedSAM, SAM2, SAMSA, SAMSA2
 ```bash
 python gui.py
 ```
-
-## Training and Evaluation
-
-Training and evaluation script is available upon request, please raise an issue.
-
 
 ## Cite
 
