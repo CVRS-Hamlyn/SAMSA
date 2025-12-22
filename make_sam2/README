@@ -1,0 +1,2 @@
+We can compile the SAM2.1 model using instructions from:
+https://pytorch.org/TensorRT/tutorials/_rendered_examples/dynamo/torch_export_sam2.html

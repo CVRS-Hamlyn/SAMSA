@@ -1,0 +1,1 @@
+PROJECT_NAME = "advanced-sam-8"
