@@ -1,0 +1,9 @@
+seed: 0
+dataset_name: msi
+fold_path: "../datasets/Registered data/collated/folds.json"
+logging: True
+transform: None
+max_number_clicks: 5
+
+# model
+model_name: equalized_sam

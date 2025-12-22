@@ -1,0 +1,5 @@
+# ruff.toml
+line-length = 156
+lint.select = ["E", "F", "I"]  # E: pycodestyle, F: pyflakes, I: isort
+# lint.ignore = ["E501"]         # Ignore long lines if you want
+extend-exclude = ["tools", "tmp", "extra", "notebooks"]

@@ -1,0 +1,9 @@
+seed: 0
+dataset_name: hib
+fold_path: "../datasets/npj_database/collated/"
+logging: True
+transform: None
+max_number_clicks: 5
+
+# model
+model_name: sam2.1_base

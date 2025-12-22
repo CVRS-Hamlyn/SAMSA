@@ -1,0 +1,13 @@
+seed: 0
+dataset_name: heipor
+logging: True
+transform: None
+
+# model
+model_name: finetune_sam2.1_base_prompted
+max_number_clicks: 5
+transform: standard
+
+# optimization
+num_epochs: 20
+batch_size: 4

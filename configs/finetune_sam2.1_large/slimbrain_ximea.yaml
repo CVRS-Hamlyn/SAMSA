@@ -1,0 +1,16 @@
+seed: 0
+dataset_name: slimbrain_ximea
+json_path: "/home/tay/Documents/datasets/slimbrain/dataset/Ximea Snapshot_5fold.json"
+dataset_root: "/home/tay/Documents/datasets/slimbrain/dataset/"
+logging: True
+transform: None
+max_number_clicks: 5
+
+# model
+model_name: finetune_sam2.1_large
+max_number_clicks: 5
+transform: standard
+
+# optimization
+num_epochs: 20
+batch_size: 4

@@ -1,0 +1,8 @@
+seed: 0
+dataset_name: heipor
+logging: True
+transform: None
+max_number_clicks: 5
+
+# model
+model_name: sam2.1_base

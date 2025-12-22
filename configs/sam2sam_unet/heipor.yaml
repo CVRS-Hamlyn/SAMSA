@@ -1,0 +1,12 @@
+seed: 0
+dataset_name: heipor
+logging: True
+
+# model
+model_name: sam2sam_unet 
+max_number_clicks: 5
+transform: None
+
+# optimization
+num_epochs: 10
+batch_size: 4

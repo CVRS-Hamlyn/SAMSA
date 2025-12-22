@@ -1,0 +1,15 @@
+seed: 0
+logging: True
+dataset_name: mix
+msi_fold_path: "../datasets/Registered data/collated/folds.json"
+hib_fold_path: "../datasets/npj_database/collated/"
+
+# model
+model_name: finetune_sam2
+max_number_clicks: 5
+transform: standard
+
+# optimization
+num_epochs: 20
+batch_size: 4
+fold_num: 2

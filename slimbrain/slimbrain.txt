@@ -1,0 +1,318 @@
+
+🔍 Validating Headwall dataset...
+
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_190_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_147_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_139_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_126_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_125_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_184_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_192_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_124_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_136_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_177_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_185_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_129_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_130_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_141_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_193_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_187_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_133_CN_2_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_188_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_183_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_149_CN_1_Headwall Linescan
+
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_120_CN_1_Headwall Linescan
+
+✅ Done validating Headwall dataset.
+
+
+🔍 Validating Ximea dataset...
+
+/home/tay/Documents/datasets/slimbrain/dataset/ID_144_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_144_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_147_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_147_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_83_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_83_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_141_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_141_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_140_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_140_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_109_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_109_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_21_CN_7_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_21_CN_7_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_47_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_47_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_38_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_38_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_39_CN_4_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_39_CN_4_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_49_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_49_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_107_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_107_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_150_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_150_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_131_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_131_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_138_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_138_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_51_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_51_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_19_CN_7_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_19_CN_7_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_34_CN_11_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_34_CN_11_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_49_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_49_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_49_CN_8_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_49_CN_8_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_152_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_152_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_73_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_73_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_128_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_128_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_91_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_91_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_113_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_113_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_112_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_112_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_18_CN_9_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_18_CN_9_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_70_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_70_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_36_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_36_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_177_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_177_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_67_CN_1_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_67_CN_1_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_136_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_136_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_142_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_142_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_115_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_115_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_101_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_101_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_62_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_62_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_115_CN_8_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_115_CN_8_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_51_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_51_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_184_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_184_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_187_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_187_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_21_CN_18_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_21_CN_18_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_89_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_89_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_126_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_126_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_67_CN_7_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_67_CN_7_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_71_CN_11_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_71_CN_11_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_53_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_53_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_40_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_40_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_103_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_103_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_106_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_106_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_25_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_25_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_69_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_69_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_126_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_126_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_96_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_96_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_65_CN_9_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_65_CN_9_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_45_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_45_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_47_CN_8_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_47_CN_8_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_74_CN_8_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_74_CN_8_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_56_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_56_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_122_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_122_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_71_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_71_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_33_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_33_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_130_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_130_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_39_CN_9_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_39_CN_9_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_97_CN_2_Ximea Snapshot
+❌ /home/tay/Documents/datasets/slimbrain/dataset/ID_97_CN_2_Ximea Snapshot:
+   - y contains only zero and one label: 1
+/home/tay/Documents/datasets/slimbrain/dataset/ID_90_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_90_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_192_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_192_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_65_CN_1_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_65_CN_1_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_120_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_120_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_56_CN_11_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_56_CN_11_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_70_CN_8_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_70_CN_8_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_70_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_70_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_86_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_86_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_135_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_135_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_148_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_148_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_38_CN_8_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_38_CN_8_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_145_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_145_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_98_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_98_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_84_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_84_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_153_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_153_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_42_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_42_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_69_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_69_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_77_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_77_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_85_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_85_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_183_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_183_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_133_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_133_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_149_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_149_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_64_CN_9_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_64_CN_9_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_72_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_72_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_77_CN_8_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_77_CN_8_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_111_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_111_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_64_CN_6_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_64_CN_6_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_58_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_58_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_193_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_193_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_133_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_133_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_125_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_125_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_75_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_75_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_67_CN_3_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_67_CN_3_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_50_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_50_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_87_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_87_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_55_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_55_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_136_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_136_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_86_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_86_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_152_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_152_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_34_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_34_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_78_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_78_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_44_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_44_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_46_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_46_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_98_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_98_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_111_CN_5_Ximea Snapshot
+❌ /home/tay/Documents/datasets/slimbrain/dataset/ID_111_CN_5_Ximea Snapshot:
+   - y contains only zero and one label: 1
+/home/tay/Documents/datasets/slimbrain/dataset/ID_52_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_52_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_87_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_87_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_190_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_190_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_93_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_93_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_151_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_151_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_71_CN_14_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_71_CN_14_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_129_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_129_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_110_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_110_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_93_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_93_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_76_CN_6_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_76_CN_6_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_64_CN_4_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_64_CN_4_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_148_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_148_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_17_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_17_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_188_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_188_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_99_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_99_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_74_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_74_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_68_CN_8_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_68_CN_8_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_124_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_124_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_50_CN_5_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_50_CN_5_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_185_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_185_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_118_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_118_CN_2_Ximea Snapshot
+/home/tay/Documents/datasets/slimbrain/dataset/ID_30_CN_2_Ximea Snapshot
+✅ /home/tay/Documents/datasets/slimbrain/dataset/ID_30_CN_2_Ximea Snapshot
+
+✅ Done validating Ximea dataset.
+

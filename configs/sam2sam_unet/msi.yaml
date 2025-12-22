@@ -1,0 +1,14 @@
+seed: 0
+dataset_name: msi
+fold_path: "../datasets/Registered data/collated/folds.json"
+logging: True
+max_number_clicks: 5
+
+# model
+model_name: sam2sam_unet 
+max_number_clicks: 5
+transform: standard
+
+# optimization
+num_epochs: 20
+batch_size: 4
